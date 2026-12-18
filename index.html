@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to My World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2 class="logo">My World 🌸</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Welcome to My World!</h1>
+    <h2>Hello, I'm Siddhi 💗</h2>
+    <p>A little world full of dreams, happiness and creativity.</p>
+    <button onclick="showMessage()">Explore My World</button>
+</section>
+
+<section id="about">
+    <h1>About Me 🌷</h1>
+    <p>
+        Hello! I am an engineering student.
+        I love learning new things, listening to music
+        and spending time with my friends and family.
+        I believe in dreaming big and working hard.
+    </p>
+</section>
+
+<section id="hobbies">
+    <h1>My Hobbies 🎀</h1>
+
+    <div class="hobby-container">
+        <div class="hobby">🎵 Listening to Music</div>
+        <div class="hobby">📚 Learning New Things</div>
+        <div class="hobby">💖 Spending Time with Family</div>
+        <div class="hobby">🌸 Exploring New Places</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h1>Thank You for Visiting! 💕</h1>
+    <p>Keep smiling and spreading happiness.</p>
+    <button onclick="changeBackground()">
+        Change My Theme
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 My World | Made with 💗 by Siddhi</p>
+</footer>
+
+<script src="script.js"></script>
+<style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff0f5;
+    color: #71334f;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffc1d6;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #9d285c;
+}
+
+nav a {
+    text-decoration: none;
+    color: #71334f;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(
+        rgba(255,192,203,0.65),
+        rgba(255,182,193,0.65)
+    ), url("https://images.unsplash.com/photo-1490750967868-88aa4486c946")
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #a52a5c;
+}
+
+.hero h2 {
+    margin: 15px;
+    font-size: 30px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+button {
+    padding: 13px 25px;
+    margin-top: 25px;
+    background: #e75480;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a52a5c;
+    transform: scale(1.08);
+}
+
+section:not(.hero) {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h1 {
+    color: #c44575;
+    margin-bottom: 25px;
+}
+
+#about p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.hobby-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hobby {
+    background: #ffc1d6;
+    padding: 25px;
+    border-radius: 15px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.hobby:hover {
+    background: #f5a1bf;
+    transform: translateY(-10px);
+}
+
+#contact {
+    background: #ffe0eb;
+}
+
+footer {
+    background: #d94f83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+<script>
+function showMessage() {
+    alert("Welcome to my beautiful world! 💗");
+}
+
+function changeBackground() {
+    document.body.style.background =
+        document.body.style.background === "lavender"
+        ? "#fff0f5"
+        : "lavender";
+}
+</script>
+</body>
+</html>
